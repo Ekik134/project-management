@@ -10,13 +10,13 @@
 
 А1: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/11/
 
-А2: [[ССЫЛКА_НА_А2]]
+А2: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/13/
 
-Б: [[ССЫЛКА_НА_Б]]
+Б: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/15/
 
-В: [[ССЫЛКА_НА_В]]
+В: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/17/
 
-Г: [[ССЫЛКА_НА_Г]]
+Г: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/19/
 
 ## Скриншоты
 
