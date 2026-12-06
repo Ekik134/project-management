@@ -19,6 +19,7 @@
 | Рабочее пространство выполнения проекта | [lesson_06](lesson_06/README.md) | [texts.md](lesson_06/texts.md) |
 | Автоматизация, контроль и маршрут согласования | [lesson_07](lesson_07/README.md) | [texts.md](lesson_07/texts.md) |
 | Первый релиз, приоритеты и масштабирование | [Видеокейсы и домашняя работа](project-management-cases/README.md) | — |
+
 ## Материалы
 
 - [Корневая страница дисциплины](https://algorthimization-course-vvodnoe.vercel.app/upravlenie-programmnymi-proektami/index.html)
