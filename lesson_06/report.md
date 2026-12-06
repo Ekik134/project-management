@@ -1,26 +1,24 @@
 # Отчёт. Рабочее пространство выполнения проекта
 
-Замените `[[...]]` своими ссылками. Если запись открывается только в закрытом портале, рядом с URL укажите её название и назначение в обычном тексте. Снимки загрузите в `screenshots/`.
+Репозиторий: https://github.com/Ekik134/project-management
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Проект: https://b24-5gm92s.bitrix24.ru/online/?IM_COLLAB=chat5
 
-Проект: [[ССЫЛКА_НА_СУЩЕСТВУЮЩИЙ_ПРОЕКТ_СЕВЕР]]
+Источник требований: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/7/
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_С_R1_R5_И_P1_P5]]
+Задача В: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/17/
 
-Задача В: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_В]]
+Задача Г: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/19/
 
-Задача Г: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_Г]]
+Бриф: https://b24-5gm92s.bitrix24.ru/doc/itBnmdaBy9CQH62fJ34J
 
-Бриф: [[ССЫЛКА_НА_РАБОЧИЙ_БРИФ]]
+Канбан: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/?F_STATE=sV180
 
-Канбан: [[ССЫЛКА_НА_КАНБАН_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
+Календарь: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/calendar/
 
-Календарь: [[ССЫЛКА_НА_КАЛЕНДАРЬ_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
+Гант или план: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/?F_STATE=sVg0
 
-Гант или план: [[ССЫЛКА_НА_ГАНТ_ПЛАН_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
-
-Обсуждение задачи В: [[ССЫЛКА_НА_ОБСУЖДЕНИЕ_С_ВОПРОСОМ_И_РЕШЕНИЕМ]]
+Обсуждение задачи В: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/17/
 
 ## Итог связности
 
