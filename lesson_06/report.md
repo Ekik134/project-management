@@ -10,7 +10,7 @@
 
 Задача Г: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/task/view/19/
 
-Бриф: https://b24-5gm92s.bitrix24.ru/doc/itBnmdaBy9CQH62fJ34J
+Бриф: https://b24-5gm92s.bitrix24.ru/doc/J3u0iSEMrgali3T5KH1z
 
 Канбан: https://b24-5gm92s.bitrix24.ru/company/personal/user/1/tasks/?F_STATE=sV180
 
@@ -22,8 +22,8 @@
 
 ## Итог связности
 
-- Фактический этап задачи В: [[название этапа или ограничение представления]]
-- Устойчивое место решения: [[бриф или описание задачи В]]
+- Фактический этап задачи В: «Не спланировано»
+- Устойчивое место решения: https://b24-5gm92s.bitrix24.ru/doc/J3u0iSEMrgali3T5KH1z
 - Проверенный путь: `R3 → P3 → В → бриф → Г`
 
 ## Скриншоты
